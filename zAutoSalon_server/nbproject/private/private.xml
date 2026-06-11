@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/DodajSO.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/racuni/UbaciRacunSO.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/server/ObradaKlijentskihZahteva.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/kupci/VratiKupcaFizickoLiceSO.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/prodavci/LoginProdavacSO.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/VratiSveSO.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/kontroler/Kontroler.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/baza/DBBroker.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/kupci/UbaciKupcaSO.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/kupci/VratiKupcaPravnoLiceSO.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/IzmeniSO.java</file>
+            <file>file:/C:/Users/Proba/Documents/NetBeansProjects/zAutoSalon_server/src/operacije/AbstractSystemOperation.java</file>
+        </group>
+    </open-files>
+</project-private>
